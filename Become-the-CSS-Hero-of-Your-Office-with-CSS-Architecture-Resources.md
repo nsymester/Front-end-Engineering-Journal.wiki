@@ -1,3 +1,5 @@
+Below are my notes from the Sitepoint Premium lesson.
+
 ## Lesson 1
 
 CSS Architecture - http://tinyurl.com/css-arch-01 
