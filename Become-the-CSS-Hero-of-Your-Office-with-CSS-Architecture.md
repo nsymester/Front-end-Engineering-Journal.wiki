@@ -1,4 +1,4 @@
-Below are my notes from the Sitepoint Premium lesson found at [www.sitepoint.com/premium/courses/become-the-css-hero-of-your-office-with-css-architecture-2969](https://www.sitepoint.com/premium/courses/become-the-css-hero-of-your-office-with-css-architecture-2969).
+Below are notes from the Sitepoint Premium lesson found at [www.sitepoint.com/premium/courses/become-the-css-hero-of-your-office-with-css-architecture-2969](https://www.sitepoint.com/premium/courses/become-the-css-hero-of-your-office-with-css-architecture-2969).
 
 ## Lesson 1
 
