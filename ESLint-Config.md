@@ -1,8 +1,11 @@
-file: .elintignore
+Create the following:
+
+file: `.elintignore`
 
 ` `
 
-file: elintrc.json
+file: `elintrc.json`
+
 ```json
 /*
 * off | 0
