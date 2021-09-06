@@ -1,8 +1,8 @@
 Install EditorConfig on VS Code
 
-Create the following
+Create the following:
 
-File:EditorConfig
+file: `.editorconfig`
 
 ```EditorConfig
 root = true
