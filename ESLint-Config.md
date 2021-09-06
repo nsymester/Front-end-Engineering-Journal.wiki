@@ -1,3 +1,5 @@
+Install ESLint on VS Code
+
 Create the following:
 
 file: `.elintignore`
