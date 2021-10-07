@@ -1,6 +1,4 @@
-# Bash Profile
-
-For Mac and Window Devices
+#.For Mac and Window Devices
 
 ## General Aliases
 
